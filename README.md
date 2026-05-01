@@ -2,7 +2,9 @@
 
 I'm a passionate developer currently navigating my foundation year at Carmel College. I love solving problems with Python and building tools that make life easier.
 
-    🔭 Currently working on: [Insert name of the project we're about to start]
+    🔭 Currently working on: [Uni-Grade-Predictor — A CLI tool for University of Liverpool students to track module progress and simulate final grade outcomes based on weighted assignment scores.
+    
+    I am currently mastering asyncio for faster web scraping and practicing Test-Driven Development (TDD) with pytest]
 
     🌱 Learning: Data Structures, Advanced Python, and Backend Development.
 
