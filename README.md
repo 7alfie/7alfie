@@ -1,16 +1,25 @@
-## Hi there, I'm Alfie, a Computer Science Student at the University of Liverpool 👋
+# Hi there, I'm Alfie! 👋
+**Computer Science Student @ University of Liverpool | Carmel College**
 
-I'm a passionate developer currently navigating my foundation year at Carmel College. I love solving problems with Python and building tools that make life easier.
+I'm a passionate developer focused on solving real-world problems with Python and building tools that improve efficiency.
 
-    🔭 Currently working on: Uni-Grade-Predictor — A CLI tool for University of Liverpool students to track module progress and simulate final grade outcomes based on weighted assignment scores.
-I am currently mastering asyncio for faster web scraping and practicing Test-Driven Development (TDD) with pytest
+---
 
-    🌱 Learning: Data Structures, Advanced Python, and Backend Development.
+### 🔭 Currently Working On
+*   **[Uni-Grade-Predictor](https://github.com/7alfie/Uni-Grade-Predictor)**: A CLI tool for Liverpool students to simulate final grade outcomes based on weighted assignment scores.
+*   **SiteSentinel**: An automated auditor for web performance and security.
+    *   *Current focus:* Mastering `asyncio` for high-speed scraping and implementing TDD with `pytest`.
 
-    💻 Tech Stack: Python, HTML/CSS (Learning Flask/SQL).
-<!--
-**7alfie/7alfie** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🌱 Learning & Development
+*   **Theory:** Data Structures, Algorithms, and Computational Logic.
+*   **Backend:** Advanced Python patterns, SQL Database Design, and Flask.
 
-Here are some ideas to get you started:
-I'm currently building an automated site auditor, and mostly some small projects to build some experience for myself.
--->
+### 💻 Tech Stack
+*   **Languages:** Python, HTML5, CSS3
+*   **Tools & Frameworks:** Git/GitHub, Pytest, (Learning Flask & SQL)
+
+---
+
+### 📬 Connect with me
+*   **Email:** [alfiemcphee9@gmail.com]
+*   **LinkedIn:** [https://www.linkedin.com/in/alfiemcphee/]
